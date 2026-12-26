@@ -1,95 +1,40 @@
 import Markdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
-import { ExternalLink, GitBranch, ArrowLeft } from 'lucide-react'
+import { ArrowUpRight, ArrowLeft, Check, CodeXml, CalendarDays } from 'lucide-react'
 import type { Project } from '@/types'
-import { Footer } from '@/components/Footer'
+import { Header, Footer, Technologies, dateLabel } from '@/components/Frame'
+import { Cover } from '@/components/Cover'
 
-export function DetailPage({ project, built_at }: { project: Project; built_at: string }) {
-  return (
-    <div className="mx-auto flex min-h-screen max-w-3xl flex-col px-5 py-10 sm:px-8">
-      <nav className="mb-8">
-        <a
-          href="/"
-          className="inline-flex items-center gap-1.5 font-mono text-sm text-muted-foreground hover:text-primary"
-        >
-          <ArrowLeft className="size-4" aria-hidden="true" />
-          all projects
-        </a>
-      </nav>
-
-      <header className="mb-8">
-        <p className="mb-2 font-mono text-sm text-primary">shiner.app</p>
-        <h1 className="font-mono text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-          {project.title}
-        </h1>
-        <p className="mt-3 text-base leading-relaxed text-muted-foreground">{project.blurb}</p>
-
-        <div className="mt-4 flex flex-wrap items-center gap-4 font-mono text-sm">
-          {project.live_url && (
-            <a
-              href={project.live_url}
-              className="inline-flex items-center gap-1.5 text-primary hover:underline"
-            >
-              <ExternalLink className="size-4" aria-hidden="true" />
-              live
-            </a>
-          )}
-          {project.repo_url && (
-            <a
-              href={project.repo_url}
-              className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground hover:underline"
-            >
-              <GitBranch className="size-4" aria-hidden="true" />
-              source
-            </a>
-          )}
+export function DetailPage({ project:p, built_at }: { project: Project; built_at: string }) {
+  return <>
+    <Header/>
+    <main className="wrap detail">
+      <a className="back" href="/" onClick={e=>{
+        if (document.referrer && new URL(document.referrer).origin === location.origin && new URL(document.referrer).pathname==='/' && history.length>1 && !e.metaKey && !e.ctrlKey){ e.preventDefault();history.back() }
+      }}><ArrowLeft/> All projects</a>
+      <div className="hero-detail">
+        <div>
+          <div className="muted dateline"><CalendarDays/> Updated {dateLabel(p.date)} · {p.type}</div>
+          <h1>{p.title}</h1><p>{p.blurb}</p>
+          <Technologies items={p.stack} full/>
+          <div className="actions">
+            {p.live_url && <a className="button" href={p.live_url} target="_blank" rel="noreferrer">Visit {new URL(p.live_url).hostname} <ArrowUpRight/></a>}
+            {p.repo_url && <a className="button light" href={p.repo_url} target="_blank" rel="noreferrer"><CodeXml/> Source code</a>}
+          </div>
         </div>
-
-        <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Tech stack">
-          {project.stack.map((tech) => (
-            <li
-              key={tech}
-              className="rounded border border-border bg-secondary px-1.5 py-0.5 font-mono text-[11px] leading-4 text-secondary-foreground"
-            >
-              {tech}
-            </li>
-          ))}
-        </ul>
-      </header>
-
-      {project.features.length > 0 && (
-        <section className="mb-8" aria-labelledby="features-heading">
-          <h2 id="features-heading" className="mb-3 font-mono text-xl font-bold text-primary">
-            Features
-          </h2>
-          <ul className="grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
-            {project.features.map((feature) => (
-              <li key={feature} className="flex gap-2.5 text-sm leading-relaxed text-foreground">
-                <span aria-hidden="true" className="mt-0.5 select-none font-mono text-primary">
-                  ▪
-                </span>
-                {feature}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {project.screenshot_url && (
-        <img
-          src={project.screenshot_url}
-          alt={`Screenshot of ${project.title}`}
-          className="mb-8 rounded-lg border border-border"
-        />
-      )}
-
-      {project.details_md && (
-        <main className="prose-andromeda">
-          <Markdown remarkPlugins={[remarkGfm]}>{project.details_md}</Markdown>
-        </main>
-      )}
-
-      <Footer built_at={built_at} />
-    </div>
-  )
+        <div className="cover"><Cover slug={p.slug}/></div>
+      </div>
+      <div className="article-body">
+        {p.features.length>0 && <section><h2>Features</h2>
+          <ul className="features">{p.features.map(f=><li key={f}><Check/>{f}</li>)}</ul>
+        </section>}
+        {p.screenshot_url && <img className="screenshot" src={p.screenshot_url} loading="lazy" alt={p.title+' interface'} onError={e=>{e.currentTarget.hidden=true}}/>}
+        {p.details_md && <section className="prose">
+          {!p.details_md.trim().startsWith('#') && <h2>Project notes</h2>}
+          <Markdown remarkPlugins={[remarkGfm]}>{p.details_md}</Markdown>
+        </section>}
+      </div>
+    </main>
+    <Footer built={built_at}/>
+  </>
 }

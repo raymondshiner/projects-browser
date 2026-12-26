@@ -1,10 +1,11 @@
 // Prerender every route to static HTML with per-page meta tags.
 import { readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { pathToFileURL } from 'node:url'
 import registry from '../src/data/projects.json' with { type: 'json' }
 
 const dist = resolve(import.meta.dirname, '../dist')
-const { render } = await import(resolve(dist, 'server/entry-server.js'))
+const { render } = await import(pathToFileURL(resolve(dist, 'server/entry-server.js')))
 
 const template = readFileSync(resolve(dist, 'index.html'), 'utf8')
 if (!template.includes('<!--app-html-->')) {
@@ -22,8 +23,8 @@ function page(path, { title, description, image }) {
     .replaceAll(/(name="description" content=")[^"]*(")/g, `$1${esc(description)}$2`)
     .replaceAll(/(property="og:description" content=")[^"]*(")/g, `$1${esc(description)}$2`)
     .replaceAll(/(name="twitter:description" content=")[^"]*(")/g, `$1${esc(description)}$2`)
-    .replaceAll(/(property="og:url" content=")[^"]*(")/g, `$1https://browse.shiner.app${path}$2`)
-    .replaceAll(/(rel="canonical" href=")[^"]*(")/g, `$1https://browse.shiner.app${path}$2`)
+    .replaceAll(/(property="og:url" content=")[^"]*(")/g, `$1https://shiner.app${path}$2`)
+    .replaceAll(/(rel="canonical" href=")[^"]*(")/g, `$1https://shiner.app${path}$2`)
   if (image) {
     html = html
       .replace('</head>', `  <meta property="og:image" content="${esc(image)}" />\n  </head>`)
@@ -35,13 +36,20 @@ function page(path, { title, description, image }) {
 writeFileSync(
   resolve(dist, 'index.html'),
   page('/', {
-    title: "Things I've Built — Raymond Shiner",
+    title: "Raymond Shiner — Software Projects",
     description:
-      'The canonical registry of everything Raymond Shiner has built — sites, apps, and tools, always current.',
+      'Explore apps, websites, and developer tools by Raymond Shiner. Browse the code, read engineering notes, and try live projects.',
   }),
 )
 
 let count = 1
+// Export only the fields the launchers need. No credentials or Home links.
+const links = registry.projects
+  .filter(p => p.live_url && p.type !== 'Archive')
+  .map(({ slug, title, live_url, type, blurb }) => ({ slug, title, url:live_url, type, blurb }))
+writeFileSync(resolve(dist,'apps.json'), JSON.stringify(links))
+writeFileSync(resolve(dist,'_redirects'), 'https://browse.shiner.app/* https://shiner.app/:splat 301\n')
+writeFileSync(resolve(dist,'_headers'), '/apps.json\n  Cache-Control: public, max-age=120\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
 for (const p of registry.projects) {
   const dir = resolve(dist, 'p', p.slug)
   mkdirSync(dir, { recursive: true })

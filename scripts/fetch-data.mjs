@@ -1,4 +1,4 @@
-// Build-time fetch: Supabase → src/data/projects.json
+import { assemble } from './catalog.mjs'
 // The anon key is public by design (RLS: public read only).
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
@@ -17,7 +17,10 @@ if (!res.ok) {
   console.error(`Supabase fetch failed: ${res.status} ${await res.text()}`)
   process.exit(1)
 }
-const projects = await res.json()
+
+const rows = await res.json()
+if (!Array.isArray(rows) || !rows.length) throw Error('Missing Supabase data')
+const projects = assemble(rows)
 if (!Array.isArray(projects) || projects.length === 0) {
   console.error('Supabase returned no projects — refusing to build an empty index.')
   process.exit(1)

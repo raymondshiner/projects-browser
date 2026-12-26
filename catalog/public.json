@@ -1,0 +1,203 @@
+{
+  "inkform": {
+    "title": "Ink & Form",
+    "url": "inkform.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-26",
+    "summary": "Learn dip pen calligraphy with animated strokes and a digital practice pad.",
+    "stack": [
+      "JavaScript",
+      "Canvas",
+      "CSS",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Nine guided lessons",
+      "Animated stroke library",
+      "Printable practice sheets",
+      "Interactive writing pad"
+    ],
+    "details": "A learner can watch a letter form, try the motion on a screen, and take the same exercise to paper. The course pairs short lessons with a nib guide and saves progress in the browser."
+  },
+  "elvish": {
+    "title": "Eldarin",
+    "url": "elvish.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-26",
+    "summary": "Study Quenya and Sindarin through short lessons, writing practice, and a wordbook.",
+    "stack": [
+      "JavaScript",
+      "PWA",
+      "CSS",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Two language paths",
+      "Word of the day",
+      "Tengwar writing practice",
+      "Progress tracking"
+    ],
+    "details": "The learning path breaks vocabulary and writing into short exercises. A local progress record lets learners return to their place, and a service worker supports repeat visits."
+  },
+  "crossword": {
+    "title": "Crossword Club",
+    "url": "crossword.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-21",
+    "summary": "Solve crosswords on your own or invite a friend to fill in the grid together.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "ChatGPT Sites"
+    ],
+    "features": [
+      "Shared puzzle invitations",
+      "Across and down clue navigation",
+      "Check and reveal controls",
+      "Printable puzzles"
+    ],
+    "details": "The grid and clue list are two ways to navigate the same puzzle. Players can work through clues in either direction, check a guess, or invite a friend to join."
+  },
+  "atlas": {
+    "title": "Atlas",
+    "url": "atlas.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-19",
+    "summary": "Track films, shows, music, games, and books in one personal media library.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Cloudflare D1",
+      "Vite",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Cross-media search",
+      "Personal library sync",
+      "RSS feeds",
+      "Google sign-in"
+    ],
+    "details": "A React client brings five types of media into one library. A Cloudflare Worker handles catalog queries, identity verification, and RSS. D1 stores the account data so a collection can follow its owner across devices."
+  },
+  "trivia": {
+    "title": "Quizhop",
+    "url": "trivia.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-21",
+    "summary": "Host a live trivia room with timed rounds and a choice of topics and difficulty.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "ChatGPT Sites"
+    ],
+    "features": [
+      "No account required",
+      "Rooms for live play",
+      "Five or ten questions",
+      "Thirty-second rounds"
+    ],
+    "details": "A host picks the topic, length, and difficulty before players join. A shared room gives everyone a short, timed game without an account setup step."
+  },
+  "annie": {
+    "title": "Gwendalyn Anne",
+    "url": "annie.shiner.app",
+    "type": "Websites",
+    "date": "2026-12-22",
+    "summary": "A visual portfolio for a Spokane dancer, instructor, model, and performer.",
+    "stack": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Dance and instruction",
+      "Modeling and stage work",
+      "Creative project features",
+      "Locally hosted typefaces"
+    ],
+    "details": "This portfolio organizes several overlapping creative practices into distinct sections. Visitors can explore performance, teaching, and costume work and contact the artist from the same site."
+  },
+  "wordsearch": {
+    "type": "Apps",
+    "date": "2026-09-23",
+    "summary": "Turn a word list into a printable puzzle and matching answer key."
+  },
+  "al-bhed-translator": {
+    "type": "Apps",
+    "date": "2026-09-12",
+    "summary": "Translate between English and Al Bhed, with a dictionary and interactive learning mode."
+  },
+  "momir-card-printer": {
+    "type": "Apps",
+    "date": "2026-09-12",
+    "summary": "Roll a random Magic creature by mana value and print a proxy for tabletop play."
+  },
+  "raymondshiner-com": {
+    "title": "Raymond Shiner",
+    "type": "Websites",
+    "date": "2026-10-27",
+    "summary": "My personal site with engineering case studies, GitHub activity, and an AI assistant."
+  },
+  "cmfc-spokane": {
+    "title": "CMFC Spokane",
+    "type": "Websites",
+    "date": "2026-09-29",
+    "summary": "A fast, accessible concept redesign for a family counseling practice in Spokane."
+  },
+  "shinersolutions-com": {
+    "title": "Shiner Solutions",
+    "url": "shinersolutions.pages.dev",
+    "type": "Websites",
+    "date": "2026-10-03",
+    "summary": "A service site for small businesses with a static frontend and email inquiries."
+  },
+  "montressor": {
+    "type": "Tools",
+    "date": "2026-12-22",
+    "summary": "An Arch Linux desktop built around Hyprland, custom panels, and GTK controls."
+  },
+  "moonkeys": {
+    "type": "Tools",
+    "date": "2026-07-02",
+    "summary": "Map keyboard shortcuts and lighting for the Moonlander from a visual editor."
+  },
+  "app-factory-template": {
+    "type": "Tools",
+    "date": "2026-07-02",
+    "summary": "A reusable project starter with authentication, payments, and automated checks."
+  },
+  "projects-browser": {
+    "title": "Shiner Portfolio",
+    "url": "shiner.app",
+    "type": "Websites",
+    "date": "2026-12-26",
+    "summary": "This searchable project portfolio, with a shared catalog for the public app launcher.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Vite",
+      "Cloudflare Pages"
+    ],
+    "features": [
+      "Project search and technology filters",
+      "Grid, list, and timeline views",
+      "Prerendered project pages",
+      "A shared public app directory"
+    ],
+    "details": "The build brings deployment metadata and curated project notes together. It produces static pages for visitors and a small public directory for the launcher. Private shortcuts live separately."
+  },
+  "rshiner-website-v1": {
+    "type": "Archive",
+    "date": "2026-09-12",
+    "summary": "My first React portfolio, with particle effects and typewriter animation."
+  },
+  "rshiner-website-v2": {
+    "type": "Archive",
+    "date": "2025-11-06",
+    "summary": "The second iteration of my portfolio, rebuilt with React, TypeScript, and Vite."
+  }
+}
