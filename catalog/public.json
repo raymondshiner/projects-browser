@@ -138,7 +138,7 @@
   "raymondshiner-com": {
     "title": "Raymond Shiner",
     "type": "Websites",
-    "date": "2026-10-27",
+    "date": "2026-12-26",
     "summary": "My personal site with engineering case studies, GitHub activity, and an AI assistant."
   },
   "cmfc-spokane": {
@@ -199,5 +199,23 @@
     "type": "Archive",
     "date": "2025-11-06",
     "summary": "The second iteration of my portfolio, rebuilt with React, TypeScript, and Vite."
+  },
+  "shiner-apps": {
+    "title": "Shiner Apps",
+    "url": "dashboard.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-26",
+    "summary": "A compact launcher that opens public apps and websites from one searchable directory.",
+    "stack": [
+      "JavaScript",
+      "Cloudflare Workers",
+      "CSS"
+    ],
+    "features": [
+      "Search by name or domain",
+      "Separate app and website filters",
+      "Responsive shortcut grid"
+    ],
+    "details": "The launcher and portfolio use the same public catalog. A Cloudflare Worker reads the published directory, renders links on the server, and adds search and filtering in the browser."
   }
 }
