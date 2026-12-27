@@ -87,13 +87,6 @@
     "date": "2026-09-29",
     "summary": "A fast, accessible concept redesign for a family counseling practice in Spokane."
   },
-  "shinersolutions-com": {
-    "title": "Shiner Solutions",
-    "url": "shinersolutions.pages.dev",
-    "type": "Websites",
-    "date": "2026-10-03",
-    "summary": "A service site for small businesses with a static frontend and email inquiries."
-  },
   "montressor": {
     "type": "Tools",
     "date": "2026-12-22",
@@ -160,7 +153,7 @@
   },
   "inkwell": {
     "title": "Inkwell",
-    "url": "inkwell-a8l.pages.dev",
+    "url": "inkwell.shiner.app",
     "type": "Apps",
     "date": "2026-12-26",
     "summary": "Practice dip pen letterforms on a canvas that draws each stroke as you learn it.",
@@ -179,7 +172,7 @@
   },
   "spruce": {
     "title": "Spruce",
-    "url": "spruce-b17.pages.dev",
+    "url": "spruce.shiner.app",
     "type": "Apps",
     "date": "2026-12-26",
     "summary": "Photograph a yard or room and get an opinionated redesign plan back.",
