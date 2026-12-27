@@ -39,26 +39,6 @@
     ],
     "details": "The learning path breaks vocabulary and writing into short exercises. A local progress record lets learners return to their place, and a service worker supports repeat visits."
   },
-  "crossword": {
-    "title": "Crossword Club",
-    "url": "crossword.shiner.app",
-    "type": "Apps",
-    "date": "2026-12-21",
-    "summary": "Solve crosswords on your own or invite a friend to fill in the grid together.",
-    "stack": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "ChatGPT Sites"
-    ],
-    "features": [
-      "Shared puzzle invitations",
-      "Across and down clue navigation",
-      "Check and reveal controls",
-      "Printable puzzles"
-    ],
-    "details": "The grid and clue list are two ways to navigate the same puzzle. Players can work through clues in either direction, check a guess, or invite a friend to join."
-  },
   "atlas": {
     "title": "Atlas",
     "url": "atlas.shiner.app",
@@ -79,46 +59,6 @@
       "Google sign-in"
     ],
     "details": "A React client brings five types of media into one library. A Cloudflare Worker handles catalog queries, identity verification, and RSS. D1 stores the account data so a collection can follow its owner across devices."
-  },
-  "trivia": {
-    "title": "Quizhop",
-    "url": "trivia.shiner.app",
-    "type": "Apps",
-    "date": "2026-12-21",
-    "summary": "Host a live trivia room with timed rounds and a choice of topics and difficulty.",
-    "stack": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "ChatGPT Sites"
-    ],
-    "features": [
-      "No account required",
-      "Rooms for live play",
-      "Five or ten questions",
-      "Thirty-second rounds"
-    ],
-    "details": "A host picks the topic, length, and difficulty before players join. A shared room gives everyone a short, timed game without an account setup step."
-  },
-  "annie": {
-    "title": "Gwendalyn Anne",
-    "url": "annie.shiner.app",
-    "type": "Websites",
-    "date": "2026-12-22",
-    "summary": "A visual portfolio for a Spokane dancer, instructor, model, and performer.",
-    "stack": [
-      "JavaScript",
-      "CSS",
-      "HTML",
-      "Cloudflare Workers"
-    ],
-    "features": [
-      "Dance and instruction",
-      "Modeling and stage work",
-      "Creative project features",
-      "Locally hosted typefaces"
-    ],
-    "details": "This portfolio organizes several overlapping creative practices into distinct sections. Visitors can explore performance, teaching, and costume work and contact the artist from the same site."
   },
   "wordsearch": {
     "type": "Apps",
@@ -217,5 +157,63 @@
       "Responsive shortcut grid"
     ],
     "details": "The launcher and portfolio use the same public catalog. A Cloudflare Worker reads the published directory, renders links on the server, and adds search and filtering in the browser."
+  },
+  "inkwell": {
+    "title": "Inkwell",
+    "url": "inkwell-a8l.pages.dev",
+    "type": "Apps",
+    "date": "2026-12-26",
+    "summary": "Practice dip pen letterforms on a canvas that draws each stroke as you learn it.",
+    "stack": [
+      "JavaScript",
+      "Canvas",
+      "CSS"
+    ],
+    "features": [
+      "Stroke-by-stroke rendering",
+      "Pointed and broad-edge nibs",
+      "Local progress tracking",
+      "Printable practice cards"
+    ],
+    "details": "Letterforms are drawn as real pen geometry rather than static images, so a learner can watch the motion before trying it. Progress is kept in the browser and the practice cards print on one sheet."
+  },
+  "spruce": {
+    "title": "Spruce",
+    "url": "spruce-b17.pages.dev",
+    "type": "Apps",
+    "date": "2026-12-26",
+    "summary": "Photograph a yard or room and get an opinionated redesign plan back.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Zustand"
+    ],
+    "features": [
+      "Installable app",
+      "Bring your own model key",
+      "Structured plan output",
+      "Offline-capable storage"
+    ],
+    "details": "A photo goes in and a structured plan comes out. Each user supplies their own model key, so the app runs without a hosted inference bill."
+  },
+  "almanac": {
+    "title": "Almanac",
+    "url": "almanac.sirlexicon.com",
+    "type": "Apps",
+    "date": "2026-09-07",
+    "summary": "One self-owned log for films, shows, games, books, and music.",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Drizzle"
+    ],
+    "features": [
+      "Five media types in one log",
+      "Per-season show tracking",
+      "Half-star ratings",
+      "Topic shortcut domains"
+    ]
   }
 }
