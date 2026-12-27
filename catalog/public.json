@@ -208,5 +208,12 @@
       "Half-star ratings",
       "Topic shortcut domains"
     ]
+  },
+  "shinersolutions-com": {
+    "title": "Shiner Solutions",
+    "url": "shinersolutions.pages.dev",
+    "type": "Archive",
+    "date": "2026-10-03",
+    "summary": "A service site for small businesses, built for a venture no longer being pursued."
   }
 }
