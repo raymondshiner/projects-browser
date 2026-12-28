@@ -58,7 +58,8 @@
       "RSS feeds",
       "Google sign-in"
     ],
-    "details": "A React client brings five types of media into one library. A Cloudflare Worker handles catalog queries, identity verification, and RSS. D1 stores the account data so a collection can follow its owner across devices."
+    "details": "A React client brings five types of media into one library. A Cloudflare Worker handles catalog queries, identity verification, and RSS. D1 stores the account data so a collection can follow its owner across devices.",
+    "hidden": true
   },
   "wordsearch": {
     "type": "Apps",
@@ -85,11 +86,12 @@
     "title": "CMFC Spokane",
     "type": "Websites",
     "date": "2026-09-29",
-    "summary": "A fast, accessible concept redesign for a family counseling practice in Spokane."
+    "summary": "A fast, accessible concept redesign for a family counseling practice in Spokane.",
+    "hidden": true
   },
   "montressor": {
     "type": "Tools",
-    "date": "2026-12-22",
+    "date": "2026-12-27",
     "summary": "An Arch Linux desktop built around Hyprland, custom panels, and GTK controls."
   },
   "moonkeys": {
@@ -149,7 +151,8 @@
       "Separate app and website filters",
       "Responsive shortcut grid"
     ],
-    "details": "The launcher and portfolio use the same public catalog. A Cloudflare Worker reads the published directory, renders links on the server, and adds search and filtering in the browser."
+    "details": "The launcher and portfolio use the same public catalog. A Cloudflare Worker reads the published directory, renders links on the server, and adds search and filtering in the browser.",
+    "hidden": true
   },
   "inkwell": {
     "title": "Inkwell",
@@ -207,7 +210,8 @@
       "Per-season show tracking",
       "Half-star ratings",
       "Topic shortcut domains"
-    ]
+    ],
+    "hidden": true
   },
   "shinersolutions-com": {
     "title": "Shiner Solutions",
@@ -215,5 +219,25 @@
     "type": "Archive",
     "date": "2026-10-03",
     "summary": "A service site for small businesses, built for a venture no longer being pursued."
+  },
+  "spire-ledger": {
+    "title": "Spire Ledger",
+    "url": "sts.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-28",
+    "summary": "Track character challenges, ascension records, and memorable runs across both Slay the Spire games.",
+    "stack": [
+      "JavaScript",
+      "CSS",
+      "Cloudflare Workers",
+      "Cloudflare D1"
+    ],
+    "features": [
+      "Per-character challenge tracking",
+      "Ascension records",
+      "Steam sign-in",
+      "Run journal with an RSS feed"
+    ],
+    "details": "Visitors can follow a public progress tracker or sign in with Steam to keep their own. The character view separates ascension records from individual challenges, and the journal lets players share stories and screenshots from a run."
   }
 }
