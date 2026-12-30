@@ -239,5 +239,26 @@
       "Run journal with an RSS feed"
     ],
     "details": "Visitors can follow a public progress tracker or sign in with Steam to keep their own. The character view separates ascension records from individual challenges, and the journal lets players share stories and screenshots from a run."
+  },
+  "savor": {
+    "title": "Savor",
+    "url": "cooking.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-28",
+    "summary": "Browse a personal recipe collection by meal, explore favorites, and follow a cooking journal.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Cloudflare Workers",
+      "Cloudflare D1"
+    ],
+    "features": [
+      "Meal and favorite filters",
+      "Recipe instructions and photos",
+      "Public cooking journal",
+      "Shareable kitchen link"
+    ],
+    "details": "Savor pairs a recipe collection with a log of meals cooked. Visitors can browse recipes and shared journal entries without an account. The owner can decide which meals to publish and keep personal notes private."
   }
 }
