@@ -37,7 +37,29 @@
       "Tengwar writing practice",
       "Progress tracking"
     ],
-    "details": "The learning path breaks vocabulary and writing into short exercises. A local progress record lets learners return to their place, and a service worker supports repeat visits."
+    "details": "The learning path breaks vocabulary and writing into short exercises. A local progress record lets learners return to their place, and a service worker supports repeat visits.",
+    "hidden": true
+  },
+  "tengwar": {
+    "title": "Tengwar",
+    "url": "tengwar.shiner.app",
+    "type": "Apps",
+    "date": "2026-12-31",
+    "summary": "Learn the Tengwar script by tracing letters, matching sounds, and transcribing English words.",
+    "stack": [
+      "JavaScript",
+      "CSS",
+      "PWA",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Twelve guided lessons",
+      "Letter tracing and writing practice",
+      "Lesson quizzes and mixed review",
+      "English transcription",
+      "Daily progress tracking"
+    ],
+    "details": "The course starts with the strokes that form individual letters. Learners combine them into words, practice phonetic English, and explore how the script is used for Quenya and Sindarin."
   },
   "atlas": {
     "title": "Atlas",
@@ -260,5 +282,25 @@
       "Shareable kitchen link"
     ],
     "details": "Savor pairs a recipe collection with a log of meals cooked. Visitors can browse recipes and shared journal entries without an account. The owner can decide which meals to publish and keep personal notes private."
+  },
+  "daylog": {
+    "title": "Daylog",
+    "url": "daylog.shiner.app",
+    "type": "Apps",
+    "date": "2027-01-01",
+    "summary": "Log activities and sleep on a daily timeline, then review how you spent your time.",
+    "stack": [
+      "Preact",
+      "Vite",
+      "Cloudflare Workers"
+    ],
+    "features": [
+      "Quick activity shortcuts",
+      "Five- and fifteen-minute time slots",
+      "Sleep tracking",
+      "Daily summaries and insights",
+      "Local guest mode"
+    ],
+    "details": "Daylog lets visitors start a time journal without an account. Guest entries stay in the browser. Signing in opens a separate journal that can sync across devices."
   }
 }
